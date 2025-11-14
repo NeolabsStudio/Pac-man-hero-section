@@ -1,0 +1,5 @@
+{
+  "name": "React Pac-Man Hero Section",
+  "description": "A playable Pac-Man game designed as a hero section for a website, built with React and Tailwind CSS. Use the arrow keys to move and start the game.",
+  "requestFramePermissions": []
+}
